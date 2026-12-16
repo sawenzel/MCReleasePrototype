@@ -16,5 +16,5 @@ O2PDPSuite::daily-20260929-0000-1, O2PDPSuite::MC-prod-2026-v13, "release MC-pro
 O2PDPSuite::daily-20261102-0000-1, O2PDPSuite::MC-prod-2026-v14, "release MC-prod-2026-v14 from daily-20261102-0000-1"
 O2PDPSuite::daily-20261122-0000-1, O2PDPSuite::MC-prod-2026-v15, "release MC-prod-2026-v15 from daily-20261122-0000-1"
 O2PDPSuite::daily-20261122-0000-1, O2PDPSuite::MC-prod-2026-v16, "duplicate of MC-prod-2026-v15 (same daily-20261122-0000-1), published by mistake, do not use"
-O2PDPSuite::daily-20261214-0000-1, O2PDPSuite::MC-prod-2026-v17, "release MC-prod-2026-v17 from daily-20261214-0000-1"
+O2PDPSuite::daily-20261214-0000-1, O2PDPSuite::MC-prod-2026-v17, "superseded by MC-prod-2026-v18 (missing O2DPG#2590), do not use"
 O2PDPSuite::daily-20261216-0000-1, O2PDPSuite::MC-prod-2026-v18, "release MC-prod-2026-v18 from daily-20261216-0000-1"
